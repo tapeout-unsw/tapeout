@@ -236,6 +236,12 @@ For the Vivado GUI, add `rtl/*.sv` as design sources and `tb/core_mc_tb.sv` or
 `tb/soc_tb.sv` as simulation top. Pick the test with `-testplusarg HEX=<path>`
 in the simulation settings.
 
+For hardware testing, the
+[`jag-fpga-implementation` branch](https://github.com/tapeout-unsw/tapeout/tree/jag-fpga-implementation/fpga/kv260)
+contains a separate FPGA implementation of the dual-core SoC for the AMD
+Kria KV260, with Vivado build scripts and a Linux host application for
+loading programs over UART and monitoring execution.
+
 </details>
 
 <a name="top-level"></a>
